@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: silver_layer
+    database: workspace
+    schema: silver
+    tables:
+      - name: silver_orders
+        columns:
+          - name: order_id
+            tests:
+              - not_null
+          - name: customer_id
+            tests:
+              - not_null

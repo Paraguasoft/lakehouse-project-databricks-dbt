@@ -1,0 +1,19 @@
+# Python / venv
+.venv/
+__pycache__/
+*.pyc
+
+# dbt artifacts
+target/
+dbt_packages/
+logs/
+
+# secrets / local config
+.env
+profiles.yml
+
+# OS / editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
